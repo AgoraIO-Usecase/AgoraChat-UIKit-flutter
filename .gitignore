@@ -22,33 +22,12 @@ migrate_working_dir/
 #.vscode/
 
 # Flutter/Dart/Pub related
+# Libraries should not include pubspec.lock, per https://dart.dev/guides/libraries/private-files#pubspeclock.
+# /pubspec.lock
 **/doc/api/
-**/ios/Flutter/.last_build_id
 .dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
 .packages
-.pub-cache/
-.pub/
-/build/
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
-/example/iOS/Podfile.lock
-/example/pubspec.lock
-
-# FVM Version Cache
-.fvm/
-.fvmrc
-
+build/
 
 # Created by https://www.toptal.com/developers/gitignore/api/windows,macos,linux,flutter
 # Edit at https://www.toptal.com/developers/gitignore?templates=windows,macos,linux,flutter
@@ -59,7 +38,6 @@ app.*.map.json
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
-.fvm/flutter_sdk
 .packages
 .pub-cache/
 .pub/
@@ -69,7 +47,8 @@ lib/generated_plugin_registrant.dart
 # For library packages, don’t commit the pubspec.lock file.
 # Regenerating the pubspec.lock file lets you test your package against the latest compatible versions of its dependencies.
 # See https://dart.dev/guides/libraries/private-files#pubspeclock
-#pubspec.lock
+# Anchored to the repository root: example/pubspec.lock stays tracked.
+/pubspec.lock
 
 # Android related
 **/android/**/gradle-wrapper.jar
@@ -109,6 +88,7 @@ lib/generated_plugin_registrant.dart
 **/ios/Flutter/flutter_export_environment.sh
 **/ios/ServiceDefinitions.json
 **/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/**/swiftpm/**
 
 # Exceptions to above rules.
 !**/ios/**/default.mode1v3
@@ -140,7 +120,6 @@ lib/generated_plugin_registrant.dart
 
 # Icon must end with two \r
 Icon
-
 
 # Thumbnails
 ._*
@@ -192,3 +171,14 @@ $RECYCLE.BIN/
 *.lnk
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,macos,linux,flutter
+pubspec_overrides.yaml
+pubspec_overrides.yaml.bk
+
+# FVM Version Cache
+.fvm/
+.vscode/
+.fvmrc
+
+# Flutter always opens Runner.xcworkspace, so its SPM lockfile is authoritative;
+# keep it tracked and re-addable while ignoring other generated swiftpm contents.
+!**/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved

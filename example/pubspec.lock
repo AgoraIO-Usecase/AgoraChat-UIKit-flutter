@@ -2,44 +2,40 @@
 # See https://dart.dev/tools/pub/glossary#lockfile
 packages:
   agora_chat_sdk:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: agora_chat_sdk
-      sha256: "0ba3ef7063e0af94b3eb3eb7d86cad839f4b0b86b030458b32b9f2cfeb94ebb1"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.4.0"
+      path: "../../im_flutter_sdk/.worktree/agora-2.0.0/agora_chat_sdk"
+      relative: true
+    source: path
+    version: "2.0.0"
   agora_chat_sdk_android:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: agora_chat_sdk_android
-      sha256: f6ffc5eeff01d128cee5d90c8ab2fd649a7d46b44e160d97e11a35cb31490124
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.4.0"
+      path: "../../im_flutter_sdk/.worktree/agora-2.0.0/agora_chat_sdk_android"
+      relative: true
+    source: path
+    version: "2.0.0"
   agora_chat_sdk_interface:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: agora_chat_sdk_interface
-      sha256: "9c10e1a14a0dd427d1077b7ea8af6c4e82ebe7093db8808525c14389516f8b5a"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.4.0"
+      path: "../../im_flutter_sdk/.worktree/agora-2.0.0/agora_chat_sdk_interface"
+      relative: true
+    source: path
+    version: "2.0.0"
   agora_chat_sdk_ios:
-    dependency: transitive
+    dependency: "direct overridden"
     description:
-      name: agora_chat_sdk_ios
-      sha256: bb85c5961be4dd14dca17405e3cb7bdde3d35c7bf8e0ed31baf4eaba7f866d9c
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.4.0"
+      path: "../../im_flutter_sdk/.worktree/agora-2.0.0/agora_chat_sdk_ios"
+      relative: true
+    source: path
+    version: "2.0.0"
   agora_chat_uikit:
     dependency: "direct main"
     description:
       path: ".."
       relative: true
     source: path
-    version: "2.3.2"
+    version: "2.0.4"
   args:
     dependency: transitive
     description:
@@ -467,10 +463,10 @@ packages:
     dependency: transitive
     description:
       name: intl
-      sha256: "3df61194eb431efc39c4ceba583b95633a403f46c9fd341e550ce0bfa50e9aa5"
+      sha256: "1ca20c894b1717686a2319b8548763d812bc0aabdac580420a44c5178c57a867"
       url: "https://pub.dev"
     source: hosted
-    version: "0.20.2"
+    version: "0.20.3"
   jni:
     dependency: transitive
     description:
@@ -515,10 +511,10 @@ packages:
     dependency: transitive
     description:
       name: meta
-      sha256: "23f08335362185a5ea2ad3a4e597f1375e78bce8a040df5c600c8d3552ef2394"
+      sha256: "307249ce4ff29d58a18e97f6345f539382eb9c9c29ecda628900f31de0443dd9"
       url: "https://pub.dev"
     source: hosted
-    version: "1.17.0"
+    version: "1.19.0"
   mime:
     dependency: transitive
     description:
@@ -944,10 +940,10 @@ packages:
     dependency: transitive
     description:
       name: vector_math
-      sha256: d530bd74fea330e6e364cda7a85019c434070188383e1cd8d9777ee586914c5b
+      sha256: fa49e1674cb84acb900141714e6c6e1f9ae099827c24d141430ff6819db4e1bc
       url: "https://pub.dev"
     source: hosted
-    version: "2.2.0"
+    version: "2.4.4"
   video_compress:
     dependency: transitive
     description:

@@ -1,7 +1,7 @@
-## 2.3.2
+## 2.0.4
 
-* Synced with em_chat_uikit 2.3.2 (all features and fixes up to this version).
-* Depends on agora_chat_sdk 1.4.0.
+* Synced with em_chat_uikit 3.1.0 (all features and fixes up to that version).
+* Depends on agora_chat_sdk ^2.0.0.
 
 ## 2.0.3
 * Upgrade agora_chat_sdk to 1.4.0.

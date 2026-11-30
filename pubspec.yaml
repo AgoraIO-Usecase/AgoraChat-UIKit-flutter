@@ -1,7 +1,7 @@
 name: agora_chat_uikit
 description: A set of ui components adapted to the chat sdk can quickly build a chat page
   and chat through the chat sdk by invoking the ui components.
-version: 2.3.2
+version: 2.0.4
 homepage: https://www.agora.io/
 
 environment:
@@ -12,7 +12,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  agora_chat_sdk: 1.4.0
+  agora_chat_sdk: ^2.0.0
   chat_uikit_theme: 1.0.4
 
   chat_uikit_keyboard_panel: 0.1.2
