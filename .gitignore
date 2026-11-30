@@ -88,7 +88,6 @@ lib/generated_plugin_registrant.dart
 **/ios/Flutter/flutter_export_environment.sh
 **/ios/ServiceDefinitions.json
 **/ios/Runner/GeneratedPluginRegistrant.*
-**/ios/**/swiftpm/**
 
 # Exceptions to above rules.
 !**/ios/**/default.mode1v3
@@ -179,6 +178,10 @@ pubspec_overrides.yaml.bk
 .vscode/
 .fvmrc
 
-# Flutter always opens Runner.xcworkspace, so its SPM lockfile is authoritative;
-# keep it tracked and re-addable while ignoring other generated swiftpm contents.
-!**/ios/Runner.xcworkspace/xcshareddata/swiftpm/Package.resolved
+# SwiftPM generated state. Flutter always opens Runner.xcworkspace, so its
+# Package.resolved lockfile stays tracked; ignore the redundant project-level
+# lockfile directory and SPM's local configuration directory.
+**/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+**/ios/**/swiftpm/configuration/
+
+.worktree/
